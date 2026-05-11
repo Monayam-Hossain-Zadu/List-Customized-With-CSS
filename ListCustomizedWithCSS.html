@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Customized With CSS</title>
+    <style>
+        .navbar{
+            border: 5px solid black;
+            width: 50%;
+            background-color: lightgray;
+            margin: auto;
+            text-align: justify;
+            padding: 15px;
+            
+            /* by giving margin 'auto' and width and not giving height the "Div" will be centerized */
+        }
+        #innerLink{
+            display: block;
+            width: 200px;
+            margin: auto;
+            padding: 25px;
+            background-color: lightgreen;
+            border-radius: 10px;
+            text-decoration: none;
+            
+        }
+        
+        #innerLink:link{
+            
+            background-color: lightgray;
+            color: white;
+        }
+        #innerLink:hover{
+            
+            background-color: lightblue;
+            color: white;
+        }
+        #innerLink:visited{
+            
+            background-color: green;
+            color: white;
+        }
+        #innerLink:checked{
+            
+            background-color: lightcyan;
+            color: white;
+        }
+        .listClass{
+            border: 5px solid black;
+            width: 50%;
+            background-color: gray;
+            margin: auto;
+            margin-top: 25px;
+            text-align: justify;
+            padding: 15px;
+            /* by giving margin 'auto' and width and not giving height the "Div" will be centerized */
+        }
+        .listClass ol li{
+            border: 1px solid black;
+            color: wheat;
+            padding: 5px;
+        }
+        .listClass ul{
+            color: whitesmoke;
+            text-align: center;
+            text-shadow: 8px;
+            list-style-type: square;
+            list-style-position:inside;
+            border: 3px dotted lightgreen;
+            border-radius: 5px;
+            padding: 2px;
+            margin: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1>Div Middle by Margin Auto</h1>
+        <p>"Alt + z" to oversize charecter into line <br> Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi possimus optio voluptatibus, nostrum similique quas tenetur officia. Exercitationem, sunt quos! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ratione molestiae aliquid tempore inventore. Quidem dolorum odio in distinctio commodi cumque. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam, tenetur. Architecto qui quibusdam dolor illo quasi maiores sunt molestias odio! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Praesentium, molestias odio vitae corporis quis vel nobis itaque eius aperiam sit perspiciatis officiis magni animi reprehenderit.</p>
+
+        <a href="" id="innerLink">Click Hare to Know More</a>
+
+    </div> 
+
+    <div class="listClass">
+        <ol type="I">
+            <li>Monayam</li>
+            <li>Rahman</li>
+            <li>Amena</li>
+            <li>Abdur</li>
+            <li>Abu Bokkor</li>
+        </ol>
+        <ul>
+            <li>Monayam</li>
+            <li>Rahman</li>
+            <li>Amena</li>
+            <li>Abdur</li>
+            <li>Abu Bokkor</li>
+        </ul>
+    </div>
+</body>
+</html>
